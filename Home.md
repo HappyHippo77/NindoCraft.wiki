@@ -3,7 +3,10 @@ Welcome to the NindoCraft wiki! As you might have noticed, this datapack is stea
 
 (Note: this datapack is extremely WIP, expect a lot of missing stuff and bugs)
 
-# Getting started
+## Getting started
 * [First Join](https://github.com/HappyHippo77/NindoCraft/wiki/First-Join)
 * [Jutsu Scroll](https://github.com/HappyHippo77/NindoCraft/wiki/Jutsu-Scroll)
 * [Ninja ID](https://github.com/HappyHippo77/NindoCraft/wiki/Ninja-ID)
+
+## Crafting
+* Crafting Table
