@@ -11,8 +11,6 @@ When you first join a world with NindoCraft installed, you will be prompted with
     Gives you a headband of your village and tags you as a member of said village. Will also be used to define which clans 
     you may choose once they get implemented.
 
-Please remember to always click all of these once they appear, as I currently have no way to identify whether or not the player has relogged or cleared the chat and not choosing one may cause issues.
-
 In addition to these messages, you will be given the following items upon joining:
 * 1x [Jutsu Scroll](https://github.com/HappyHippo77/NindoCraft/wiki/Jutsu-Scroll)
 * 1x [Ninja ID](https://github.com/HappyHippo77/NindoCraft/wiki/Ninja-ID)
