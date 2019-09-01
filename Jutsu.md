@@ -10,3 +10,4 @@ Jutsu are the core of a shinobi's existance, used in their daily life as well as
 
 ## Elementless
 * [Transformation](https://github.com/HappyHippo77/NindoCraft/wiki/Transformation)
+* [Chakra Control](https://github.com/HappyHippo77/NindoCraft/wiki/Chakra-Control)
