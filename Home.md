@@ -22,7 +22,7 @@ When you first join a world with NindoCraft installed, you will be prompted with
 Please remember to always click all of these once they appear, as I currently have no way to identify whether or not the player has relogged or cleared the chat and not choosing one may cause issues.
 
 In addition to these messages, you will be given the following items upon joining:
-* [Jutsu Scroll](https://github.com/HappyHippo77/NindoCraft/wiki/Jutsu-Scroll)
+* 1x [Jutsu Scroll](https://github.com/HappyHippo77/NindoCraft/wiki/Jutsu-Scroll)
 * 1x [Ninja ID](https://github.com/HappyHippo77/NindoCraft/wiki/Ninja-ID)
 
 Both of these items will be explained in other parts of the wiki.
