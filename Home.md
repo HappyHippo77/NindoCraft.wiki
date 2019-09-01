@@ -21,6 +21,6 @@ Please remember to always click all of these once they appear, as I currently ha
 
 In addition to these messages, you will be given the following items upon joining:
 * 1x Jutsu Scroll
-* 1x Ninja ID
+* 1x [Ninja ID](https://github.com/HappyHippo77/NindoCraft/wiki/Ninja-ID)
 
 Both of these items will be explained in other parts of the wiki.
