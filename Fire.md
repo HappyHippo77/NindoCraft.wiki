@@ -2,3 +2,4 @@
 The element of fire is powerful and dangerous. Wielders of this nature must exercise careful control over their techniques, particularly while near flammable objects.
 
 ## Jutsu
+* [Fire Style: Cinder Technique](https://github.com/HappyHippo77/NindoCraft/wiki/Fire-Style:-Cinder-Technique)
