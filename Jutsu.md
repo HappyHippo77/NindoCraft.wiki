@@ -3,7 +3,7 @@ Jutsu are the core of a shinobi's existance, used in their daily life as well as
 
 ## Chakra Natures
 * [Fire](https://github.com/HappyHippo77/NindoCraft/wiki/Fire)
-* Water
+* [Water](https://github.com/HappyHippo77/NindoCraft/wiki/Water)
 * Wind
 * Lightning
 * Earth
