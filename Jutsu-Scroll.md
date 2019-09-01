@@ -9,4 +9,5 @@ The first four slots are the Hand Sign slots. Select one of these slots to begin
 <a href="https://imgur.com/AnQ6rUz"><img src="https://media.giphy.com/media/kHD0BYmtzLAaaOhJDy/giphy.gif" title="source: imgur.com" /></a>
 
 If you mess up the combination, you can select the sixth slot (red X mark) to cancel. The jutsu will also cancel after a certain delay. 
+
 To exit this mode, select the last slot (green back arrow). The two full red slots have no use.
