@@ -14,3 +14,4 @@ Welcome to the NindoCraft wiki! As you might have noticed, this datapack is stea
 ## Items
 * [Shuriken](https://github.com/HappyHippo77/NindoCraft/wiki/Shuriken)
 * [Explosive Tag](https://github.com/HappyHippo77/NindoCraft/wiki/Explosive-Tag)
+* [Headband](https://github.com/HappyHippo77/NindoCraft/wiki/Headband)
