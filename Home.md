@@ -10,3 +10,6 @@ Welcome to the NindoCraft wiki! As you might have noticed, this datapack is stea
 
 ## Crafting
 * [Crafting Table](https://github.com/HappyHippo77/NindoCraft/wiki/Crafting-Table)
+
+## Items
+* [Shuriken](https://github.com/HappyHippo77/NindoCraft/wiki/Shuriken)
