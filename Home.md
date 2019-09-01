@@ -7,6 +7,7 @@ Welcome to the NindoCraft wiki! As you might have noticed, this datapack is stea
 * [First Join](https://github.com/HappyHippo77/NindoCraft/wiki/First-Join)
 * [Jutsu Scroll](https://github.com/HappyHippo77/NindoCraft/wiki/Jutsu-Scroll)
 * [Ninja ID](https://github.com/HappyHippo77/NindoCraft/wiki/Ninja-ID)
+* [Jutsu](https://github.com/HappyHippo77/NindoCraft/wiki/Jutsu)
 
 ## Crafting
 * [Crafting Table](https://github.com/HappyHippo77/NindoCraft/wiki/Crafting-Table)
