@@ -9,4 +9,4 @@ Welcome to the NindoCraft wiki! As you might have noticed, this datapack is stea
 * [Ninja ID](https://github.com/HappyHippo77/NindoCraft/wiki/Ninja-ID)
 
 ## Crafting
-* Crafting Table
+* [Crafting Table](https://github.com/HappyHippo77/NindoCraft/wiki/Crafting-Table)
