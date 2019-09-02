@@ -1,5 +1,5 @@
 # Explosive Tag
-The explosive tag is a powerful tool for traps and infiltration. Making a powerful explosion when triggered, it can break through some walls and kill targets.
+The explosive tag is a powerful tool for traps and infiltration. Making a large explosion when triggered, it can break through some walls and kill targets.
 
 ## Recipe
 <a href="https://imgur.com/a1syDoX"><img src="https://i.imgur.com/a1syDoX.png" title="source: imgur.com" /></a>̈
