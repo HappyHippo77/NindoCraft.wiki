@@ -9,4 +9,4 @@ A very useful technique for mobility, this technique gives a player some movemen
 N/A
 
 ### Requirements
-1 chakra per second
+* 1 Chakra per second
