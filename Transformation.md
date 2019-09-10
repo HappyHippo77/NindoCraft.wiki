@@ -7,5 +7,5 @@ The transformation jutsu is extremely useful for hiding or infiltration. Once pe
 N/A
 
 ### Requirements
-* Chakra: 10
+* 10 Chakra
 * A mob within a 4 block radius
