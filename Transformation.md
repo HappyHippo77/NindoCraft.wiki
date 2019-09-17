@@ -4,7 +4,7 @@ The transformation jutsu is extremely useful for hiding or infiltration. Once pe
 <a href="https://media.giphy.com/media/hrMAf6sUiozxNLWpPj/giphy.gif"><img src="https://media.giphy.com/media/hrMAf6sUiozxNLWpPj/giphy.gif" /></a>
 
 ### Hand Signs
-N/A
+4-3
 
 ### Requirements
 * 10 Chakra
