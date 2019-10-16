@@ -5,5 +5,5 @@ A passive ability, this technique doesn't deal any damage. Instead, it lights up
 ## Hand Signs
 1-2
 
-# Requirements
+## Requirements
 * 5 Chakra
