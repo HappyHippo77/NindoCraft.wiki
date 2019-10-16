@@ -16,4 +16,4 @@ Note: The barrier in the recipe must be replaced with one of the following:
 * Grass Seeds - Kusa
 
 ## Use
-Right click to put on head. Holding it in the main or off-hand displays it on the arm. No real function apart from looking cool. (but hey, what other function does a headband need?)
+Right click to put on head. Holding it in the main or off-hand displays it on the arm. No real function apart from looking cool (but hey, what other function does a headband need?).
