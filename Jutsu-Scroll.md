@@ -18,5 +18,9 @@ If you mess up the combination, you can select the sixth slot (red X mark) to ca
 To exit this mode, select the last slot (green back arrow). The two full red slots have no use.
 
 ## Hand Signless Jutsu
-Some jutsu don't use any handsigns to perform. Once attained, these techniques can be scrolled through using the right and left click buttons on your mouse. Once you have the technique selected, hold shift and left click to perform it.
+Some jutsu don't use any handsigns to perform. Once attained, these techniques can be scrolled through using the right and left click buttons on your mouse. Once you have the technique selected, hold shift and left click to perform it. These techniques will be written in the wiki as having handsigns of "N/A".
+
 <a href="https://media.giphy.com/media/hV0YVu6sI0sneyfnJx/giphy.gif"><img src="https://media.giphy.com/media/hV0YVu6sI0sneyfnJx/giphy.gif" /></a>
+
+## Toggle Jutsu
+Some jutsu can be toggled. Some can be toggled by repeating the jutsu over again. All toggle-based jutsu can be disabled by holding shift while swapping the jutsu scroll to the off-hand (default 'F').
