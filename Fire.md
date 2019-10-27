@@ -10,3 +10,4 @@ The element of fire is powerful and dangerous. Wielders of this nature must exer
 * [Fire Style: Flash Fan Technique](https://github.com/HappyHippo77/NindoCraft/wiki/Fire-Style:-Flash-Fan-Technique)
 * [Fire Style: Mythical Fire Flower Technique](https://github.com/HappyHippo77/NindoCraft/wiki/Fire-Style:-Mythical-Fire-Flower-Technique)
 * [Fire Style: Flame Sphere Technique](https://github.com/HappyHippo77/NindoCraft/wiki/Fire-Style:-Flame-Sphere-Technique)
+* [Fire Style: Great Fireball Technique](https://github.com/HappyHippo77/NindoCraft/wiki/Fire-Style:-Great-Fireball-Technique)
