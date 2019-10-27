@@ -1,5 +1,5 @@
 # Fire Style: Mythical Fire Flower Technique
-A user of this technique releases five balls of fire, which can be controlled by looking in the direction of the target and will home in on close enemies.
+A user of this technique releases five balls of fire, which can be controlled by looking in the direction of the target and will hone in on close enemies.
 
 ![](https://media.giphy.com/media/hSWKd0BH1ZyhGGKH16/giphy.gif)
 
