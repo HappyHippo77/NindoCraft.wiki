@@ -8,14 +8,15 @@ To perform jutsu, you must first have enough chakra to perform the technique. To
 
 ## Hand Signs
 The first type of ninjutsu you can perform with this scroll involves the memorization and use of hand signs. To perform hand signs, hold shift and right click with the Jutsu Scroll selected in the hot bar. Your inventory will be switched and you will enter hand sign mode. Once in hand sign mode, you should see this in your hotbar: 
-<a href="https://imgur.com/AnQ6rUz"><img src="https://i.imgur.com/AnQ6rUz.png" title="source: imgur.com" /></a>
+<a href="https://imgur.com/tLJyOzB"><img src="https://i.imgur.com/tLJyOzB.png" title="source: imgur.com" /></a>
 
-The first four slots are the Hand Sign slots. Select one of these slots to begin weaving signs, then perform the correct combination by selecting the respective slots. Once you have performed the combination, select the fifth slot (green check mark) to cast the jutsu.
-<a href="https://media.giphy.com/media/kHD0BYmtzLAaaOhJDy/giphy.gif"><img src="https://media.giphy.com/media/kHD0BYmtzLAaaOhJDy/giphy.gif" /></a>
+The first four slots are the Hand Sign slots. Selecting one of these slots will _begin_ the string, and selecting the respective slots afterwards will make up the _actual_ string (So if you needed to perform a jutsu that went "2-1-3-2-4", You would actually have to do "X-2-1-3-2-4", replacing X with any one of the hand sign slots). Note that you cannot perform the same handsign twice, so you cannot start the string by selecting the same slot that the jutsu starts with. Once you have performed the combination, select the fifth slot (green check mark) to cast the jutsu.
+
+![](https://media.giphy.com/media/Ur2mDtjXgDckoiEahh/giphy.gif)
 
 If you mess up the combination, you can select the sixth slot (red X mark) to cancel. The jutsu will also cancel after a certain delay. 
 
-To exit this mode, select the last slot (green back arrow). The two full red slots have no use.
+To exit this mode, select the last slot (green back arrow). The full red slot has no use.
 
 ## Hand Signless Jutsu
 Some jutsu don't use any handsigns to perform. Once attained, these techniques can be scrolled through using the right and left click buttons on your mouse. Once you have the technique selected, hold shift and left click to perform it. These techniques will be written in the wiki as having handsigns of "N/A".
@@ -23,4 +24,4 @@ Some jutsu don't use any handsigns to perform. Once attained, these techniques c
 <a href="https://media.giphy.com/media/hV0YVu6sI0sneyfnJx/giphy.gif"><img src="https://media.giphy.com/media/hV0YVu6sI0sneyfnJx/giphy.gif" /></a>
 
 ## Toggle Jutsu
-Some jutsu can be toggled. Some can be toggled by repeating the jutsu over again. All toggle-based jutsu can be disabled by holding shift while swapping the jutsu scroll to the off-hand (default 'F').
+Some jutsu can be toggled. Some can be toggled by repeating the jutsu over again. All toggle-based jutsu can be disabled by holding shift while swapping the jutsu scroll to the off-hand (default 'F'), or by selecting the seventh slot in handsign mode.
