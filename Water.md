@@ -4,3 +4,4 @@ The element of water is both strong and graceful. Users of this nature thrive on
 ## Jutsu
 * [Water Style: Fish Spit Technique](https://github.com/HappyHippo77/NindoCraft/wiki/Water-Style:-Fish-Spit-Technique)
 * [Water Style: Water Pellet Technique](https://github.com/HappyHippo77/NindoCraft/wiki/Water-Style:-Water-Pellet-Technique)
+* [Water Style: Water Shuriken](https://github.com/HappyHippo77/NindoCraft/wiki/Water-Style:-Water-Shuriken)
