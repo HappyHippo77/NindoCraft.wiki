@@ -6,3 +6,4 @@ The element of water is both strong and graceful. Users of this nature thrive on
 * [Water Style: Water Pellet Technique](https://github.com/HappyHippo77/NindoCraft/wiki/Water-Style:-Water-Pellet-Technique)
 * [Water Style: Water Shuriken](https://github.com/HappyHippo77/NindoCraft/wiki/Water-Style:-Water-Shuriken)
 * [Water Style: Water Puddle Technique](https://github.com/HappyHippo77/NindoCraft/wiki/Water-Style:-Water-Puddle-Technique)
+* [Water Style: Beach Crab](https://github.com/HappyHippo77/NindoCraft/wiki/Water-Style:-Beach-Crab)
