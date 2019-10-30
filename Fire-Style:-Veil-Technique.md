@@ -7,4 +7,4 @@ A useful technique for pvp, the caster of this technique fires blinding light to
 2-1-2
 
 ## Requirements
-* 15 Chakra
+* 25 Chakra
