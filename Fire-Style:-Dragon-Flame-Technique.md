@@ -4,7 +4,7 @@ A user of this technique expels a powerful stream of flame from their mouth, dam
 ![](https://media.giphy.com/media/TKcW09FZg9YzZfyCWr/giphy.gif)
 
 ## Requirements
-75 Chakra
+125 Chakra
 
 ## Hand Signs
 3-2-4-1-3-1-2
