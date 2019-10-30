@@ -4,7 +4,7 @@ The icon of fire style users, this technique is perhaps the most well known, and
 ![](https://media.giphy.com/media/U8MuqHOJCl1qTcc8f8/giphy.gif)
 
 ## Requirements
-* 65 Chakra
+* 95 Chakra
 
 ## Hand Signs
 1-2-1-4-2-1
