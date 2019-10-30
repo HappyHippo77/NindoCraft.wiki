@@ -7,4 +7,4 @@ One of the first offense-based fire nature techniques a person learns, this tech
 N/A
 
 ## Requirements
-* 5 Chakra (per shuriken)
+* 10 Chakra (per shuriken)
