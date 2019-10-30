@@ -6,4 +6,4 @@ This is a very basic technique, and the first one that people with a fire nature
 1
 
 ## Requirements
-* 5 Chakra
+* 10 Chakra
