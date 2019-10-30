@@ -7,4 +7,4 @@ A combative technique, this jutsu expels an arrow of fire which grows in size an
 2-3-1-2
 
 ## Requirements
-* 30 Chakra
+* 45 Chakra
