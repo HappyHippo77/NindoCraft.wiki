@@ -7,4 +7,4 @@ A user of this technique releases five balls of fire, which can be controlled by
 2-1-2-3-1-2
 
 ## Requirements
-50 Chakra
+80 Chakra
