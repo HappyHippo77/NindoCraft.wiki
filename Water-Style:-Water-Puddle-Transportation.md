@@ -3,8 +3,8 @@ A very simple passive ability, this technique doesn't even need to be activated.
 
 ![](https://media.giphy.com/media/VGiOlwUqSlpFqgWsvx/giphy.gif)
 
-## Requirements
-The caster must be in water when the Water Puddle technique is activated
-
 ## Hand Signs
 N/A
+
+## Requirements
+The caster must be in water when the Water Puddle technique is activated
