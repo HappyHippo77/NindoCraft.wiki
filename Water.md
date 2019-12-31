@@ -11,3 +11,4 @@ The element of water is both strong and graceful. Users of this nature thrive on
 * [Water Style: Water Sword](https://github.com/HappyHippo77/NindoCraft/wiki/Water-Style:-Water-Sword)
 * [Water Style: Water Puddle Transportation](https://github.com/HappyHippo77/NindoCraft/wiki/Water-Style:-Water-Puddle-Transportation)
 * [Water Style: Water Armor](https://github.com/HappyHippo77/NindoCraft/wiki/Water-Style:-Water-Armor)
+* [Water Style: Water Fuuma Shuriken](https://github.com/HappyHippo77/NindoCraft/wiki/Water-Style:-Fuuma-Water-Shuriken)
